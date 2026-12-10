@@ -22,8 +22,9 @@
       instagramZJ: 'zonajumpingsr'
     },
 
-    // ⚠️ PENDIENTE: WhatsApp real del dueño (formato internacional, sin + ni espacios). Editable desde el panel.
-    WHATSAPP_DUENO: '5490000000000',
+    // WhatsApp del negocio (formato internacional: 54 + 9 + código de área + número, sin + ni espacios).
+    // El dueño lo puede cambiar desde el panel (Ajustes → General) cuando el sistema esté conectado a Firebase.
+    WHATSAPP_DUENO: '5492604670866',
 
     // —— editable desde el panel ——
     RESERVAS_HASTA: '2027-02-28',         // hasta qué fecha se toman reservas de eventos (el dueño la va corriendo)
